@@ -2,6 +2,9 @@
 
 A simple e-commerce backend built with Spring Boot and MongoDB for the in-class assignment.
 
+## Demo Video
+https://drive.google.com/file/d/1NlxPwdWu8CsdTtmuK61uejOC5LMhsDLj/view?usp=sharing
+
 ## Tech Used
 - Spring Boot 4.0.1
 - MongoDB
